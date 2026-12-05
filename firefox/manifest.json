@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "Birthday Wish Helper",
+  "version": "1.0.0",
+  "description": "Pick a ready birthday wish for friends and family, add their name, copy it in one click, and get reminders before birthdays.",
+  "homepage_url": "https://happybirthdaywishes.my/",
+  "icons": {
+    "48": "icons/icon-48.png",
+    "96": "icons/icon-96.png",
+    "128": "icons/icon-128.png"
+  },
+  "action": {
+    "default_title": "Birthday Wish Helper",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "48": "icons/icon-48.png",
+      "96": "icons/icon-96.png"
+    }
+  },
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "permissions": ["storage", "alarms", "notifications", "clipboardWrite"],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "birthday-wish-helper@happybirthdaywishes.my",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  }
+}
