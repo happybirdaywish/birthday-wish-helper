@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Birthday Wish Helper</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <h1>🎂 Birthday Wish Helper</h1>
+    <nav class="tabs">
+      <button class="tab active" data-tab="wishes">Wishes</button>
+      <button class="tab" data-tab="reminders">Reminders</button>
+    </nav>
+  </header>
+
+  <section id="tab-wishes" class="panel active">
+    <label class="field">
+      <span>Their name (optional)</span>
+      <input id="name" type="text" maxlength="40" placeholder="e.g. Sarah">
+    </label>
+    <div id="cats" class="cats"></div>
+    <div class="row">
+      <button id="random" class="ghost">🎲 Random wish</button>
+    </div>
+    <ul id="list" class="list"></ul>
+    <a id="more" class="more" href="https://happybirthdaywishes.my/" target="_blank" rel="noopener">More wishes on happybirthdaywishes.my →</a>
+  </section>
+
+  <section id="tab-reminders" class="panel">
+    <p class="hint">Add a birthday and you'll get a notification one day before and on the day.</p>
+    <form id="add-form" class="add">
+      <input id="r-name" type="text" maxlength="40" placeholder="Name" required>
+      <input id="r-date" type="date" required>
+      <button type="submit">Add</button>
+    </form>
+    <ul id="r-list" class="list"></ul>
+    <p id="r-empty" class="hint">No birthdays saved yet.</p>
+  </section>
+
+  <footer>
+    <a href="https://happybirthdaywishes.my/" target="_blank" rel="noopener">happybirthdaywishes.my</a>
+    <span>· Your data stays on this device.</span>
+  </footer>
+
+  <div id="toast" class="toast">Copied!</div>
+  <script src="wishes.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
