@@ -18,6 +18,13 @@ Wishes and ideas come from **[Happy Birthday Wishes](https://happybirthdaywishes
 
 ![Birthday reminders](screenshots/screenshot-3-reminders.png)
 
+## Get it
+
+- **Microsoft Edge:** [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/birthday-wish-helper/onaabmifhihohphddabmmfeemicdhemk)
+- **Thunderbird:** [Thunderbird Add-ons](https://addons.thunderbird.net/en-US/thunderbird/addon/birthday-wish-helper-tb/)
+- **Firefox, Opera, Whale:** in store review
+- **Chrome, Brave, Vivaldi:** install from source (see below)
+
 ## Which folder is for which browser
 
 | Folder | Works in | Manifest |
